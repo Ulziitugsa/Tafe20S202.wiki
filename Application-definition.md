@@ -1,1 +1,1 @@
-a
+Start_Finance is an application that serves for Financial maintenance with the inclusion of extra functions to maintain Personal information, Contact Details, Appointments & Shopping List. The application is currently work in progress, It is developed using MS Visual Studio 2015 UWP - C# accessing to the SQLite database. 
